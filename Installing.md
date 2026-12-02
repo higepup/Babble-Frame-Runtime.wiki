@@ -29,11 +29,24 @@ unpack it on the headset and run `./install.sh`.
   releases, never from upstream.
 - **Uninstall:** run `~/.local/share/babble-frame-runtime/uninstall.sh`.
 
-## VRCFaceTracking module
+## Choosing an output
 
-Until further notice, this
-[VRCFT module](https://raw.githubusercontent.com/Project-Babble/Babble-Frame-Runtime/refs/heads/main/VRCFaceTracking.Baballonia_v4.0.0.zip)
-is required on the PC for VRCFaceTracking to receive the tracking.
+The tracking can go to more than one place at once.
+
+| Output | For | Turn it on | On the PC |
+|---|---|---|---|
+| **VRChat Native** | VRChat's own face tracking | Babble tab → Outputs | nothing |
+| **Resonite routes** | Resonite's OSC receivers: plain values at `/babble/face/…` (port 9010) and `/babble/eye/…` (port 9011) | web UI → OSC | nothing |
+| **VRCFaceTracking** (on by default) | VRChat avatars with custom VRCFT face tracking parameters | Babble tab → Outputs | VRCFaceTracking with the Babble module |
+| **Babble OSC** | apps that read the Baballonia OSC format | Babble tab → Outputs | allow its UDP port in Windows Firewall |
+
+The web UI's OSC page also has routes for VRChat avatar parameters (VRCFT v2 names), EyeTrackVR and any custom
+layout; see [Tuning Suite](Tuning-Suite#osc).
+
+**VRCFaceTracking module.** You need VRCFaceTracking only for VRChat avatars with custom VRCFT parameters. Until
+further notice, it needs this
+[Baballonia module](https://raw.githubusercontent.com/Project-Babble/Babble-Frame-Runtime/refs/heads/main/VRCFaceTracking.Baballonia_v4.0.0.zip)
+on the PC to receive the tracking.
 
 ## Upstream release
 

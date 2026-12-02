@@ -1,6 +1,7 @@
 Babble Frame Runtime reads the Steam Frame's eye cameras, and a wired Babble face tracker for the mouth, and runs a
 set of optimized neural networks to output expression values (eye openness, widening, pupil dilation; jaw, lips,
-cheeks and tongue), which it sends to VRCFaceTracking on your PC.
+cheeks and tongue), which it sends to VRChat, Resonite,
+VRCFaceTracking or any OSC app.
 
 It is installed as a SteamVR driver for settings integration. The driver starts the runtime as a separate process
 and restarts it if it stops, so a problem in the runtime never affects SteamVR.
@@ -13,9 +14,11 @@ and restarts it if it stops, so a problem in the runtime never affects SteamVR.
 - **Presence:** tracking pauses while the headset is off the head (proximity sensor), and the cameras turn off.
 - **SteamVR Settings:** an Expression Tracking section to turn mouth and eye tracking on and off and set the eye
   tracking rate.
-- **Outputs:**
-  - OSC in the Baballonia format for VRCFaceTracking.
-  - VRChat native face tracking and Babble OSC.
+- **Outputs** (see [Installing](Installing#choosing-an-output)):
+  - VRChat native face tracking, straight into VRChat with nothing on the PC.
+  - Resonite and other OSC apps, through the tuning suite's OSC routes.
+  - VRCFaceTracking, for VRChat avatars with custom VRCFT parameters.
+  - Babble OSC in the Baballonia format.
   - A plugin interface for other outputs.
 - **Dataset capture:** an optional guided recording app, installed from the Babble tab's Diagnostics page.
 
