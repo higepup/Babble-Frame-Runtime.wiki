@@ -36,12 +36,18 @@ The tracking can go to more than one place at once.
 | Output | For | Turn it on | On the PC |
 |---|---|---|---|
 | **VRChat Native** | VRChat's own face tracking | Babble tab → Outputs | nothing |
-| **Resonite routes** | Resonite's OSC receivers: plain values at `/babble/face/…` (port 9010) and `/babble/eye/…` (port 9011) | web UI → OSC | nothing |
+| **Babble OSC** (port 8888) | Resonite's built-in Babble driver (eyes and face), and other apps that read the Baballonia OSC format | Babble tab → Outputs | allow UDP 8888 in Windows Firewall |
 | **VRCFaceTracking** (on by default) | VRChat avatars with custom VRCFT face tracking parameters | Babble tab → Outputs | VRCFaceTracking with the Babble module |
-| **Babble OSC** | apps that read the Baballonia OSC format | Babble tab → Outputs | allow its UDP port in Windows Firewall |
 
-The web UI's OSC page also has routes for VRChat avatar parameters (VRCFT v2 names), EyeTrackVR and any custom
-layout; see [Tuning Suite](Tuning-Suite#osc).
+**Resonite.** Turn on **Babble OSC** and leave **Send To** on Auto, which sends to the PC you stream from (or set
+the PC address on the Outputs page). Then add `-ForceBabble` to Resonite's launch options in Steam. If the
+Babble driver loaded, Resonite has a **Settings → Devices → Project Babble** section, where its port must match
+(8888). The optional ResoniteBaballoniaEyeExpressions mod (2.1.0 or later) adds more Babble features. See
+Resonite's [face and eye tracking setup](https://wiki.resonite.com/Face_and_Eye_Tracking_(Setup)).
+
+The web UI's OSC page also has routes for VRChat avatar parameters (VRCFT v2 names), EyeTrackVR, plain
+`/babble/face/…` and `/babble/eye/…` values for in-world OSC receivers or other apps, and any custom layout; see
+[Tuning Suite](Tuning-Suite#osc).
 
 **VRCFaceTracking module.** You need VRCFaceTracking only for VRChat avatars with custom VRCFT parameters. Until
 further notice, it needs this

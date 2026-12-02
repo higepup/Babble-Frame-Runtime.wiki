@@ -16,9 +16,10 @@ and restarts it if it stops, so a problem in the runtime never affects SteamVR.
   tracking rate.
 - **Outputs** (see [Installing](Installing#choosing-an-output)):
   - VRChat native face tracking, straight into VRChat with nothing on the PC.
-  - Resonite and other OSC apps, through the tuning suite's OSC routes.
+  - Resonite, through its built-in Babble driver (Babble OSC).
+  - Any other OSC app, through the tuning suite's OSC routes.
   - VRCFaceTracking, for VRChat avatars with custom VRCFT parameters.
-  - Babble OSC in the Baballonia format.
+  - Babble OSC in the Baballonia format, for other apps that read it.
   - A plugin interface for other outputs.
 - **Dataset capture:** an optional guided recording app, installed from the Babble tab's Diagnostics page.
 
