@@ -127,7 +127,7 @@ face and eye on different ports. All routes start off. Per route:
 
 | Setting | |
 |---|---|
-| Layout | `vrcft_v2` (VRChat avatar parameters, VRCFaceTracking v2 names), `vrcft_v2_binary` (binary-encoded bool parameters), `baballonia` (what the VRCFT Babble module reads), `etvr` (EyeTrackVR / legacy eye parameters), `resonite` (`/babble/face/…`, `/babble/eye/…`), `passthrough` (every signal as `<prefix>/<name>`), or `custom` |
+| Layout | `vrcft_v2` (VRChat avatar parameters, VRCFaceTracking v2 names), `vrcft_v2_binary` (binary-encoded bool parameters), `baballonia` (what the VRCFT Babble module reads), `etvr` (EyeTrackVR / legacy eye parameters), `resonite`, shown as *Plain OSC (in-world receivers)* (`/babble/face/…`, `/babble/eye/…`, for OSC receivers built in a world or other apps; Resonite's own Babble driver reads the [Babble OSC output](Installing#choosing-an-output) instead), `passthrough` (every signal as `<prefix>/<name>`), or `custom` |
 | Custom mappings | address + expression, added to the layout (or the whole list for `custom`). Expressions: a signal, a number, `avg/max/min/sum(a, b, …)`, `sub`, `mul`, `inv`, `neg`, `abs`, `clamp`, `pos`, `negpart`, nested |
 | Prefix | replaces `{prefix}` in addresses |
 | Bundle, max rate, only changed, keepalive | how and when values are sent |
